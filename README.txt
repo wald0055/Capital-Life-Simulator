@@ -1,1 +1,1 @@
-Upload index.html and game.js together to the same folder. Virtual money only. Local saves are browser and origin specific.
+
